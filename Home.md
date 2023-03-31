@@ -1,5 +1,16 @@
 Bienvenidos a la documentación de vinilos app.
 
+## Integrantes 
+
+
+Nombre | Correo
+-- | --
+Alejandro Figueroa | [d.figueroaa@uniandes.edu.co](mailto:d.figueroaa@uniandes.edu.co)
+Juan Ramirez| [jc.ramirezg12@uniandes.edu.co](mailto:jc.ramirezg12@uniandes.edu.co)
+Beatriz Mejia| 
+Alberto Alvarez | 
+
+
 ## Documentación
 ### [Inception](Inception)
 ### [Sprint 1](Sprint-uno)
