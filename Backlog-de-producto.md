@@ -1,7 +1,4 @@
-# Inception
-
-## Backlog de producto
-
+# Backlog de producto
 
 
 Estimación del cálculo de velocidad para el sprint [calculo_velocidad]()
