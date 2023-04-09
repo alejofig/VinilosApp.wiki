@@ -10,7 +10,7 @@ Prioridad | Id | Historia | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Tareas
 3 | HU03 | Consultar el listado de artistas | 3 |  X |  |  | * primera <br> * segunda <br> * tercera <br>
 4 | HU04 | Consultar la información detallada de un artista | 3 |   | X |  | * primera <br> * segunda <br> * tercera <br>
 5 | [HU05](https://github.com/alejofig/VinilosApp/wiki/HU05) | Consultar listado de coleccionistas | 3 |   |  | X | * primera <br> * segunda <br> * tercera <br>
-6 | HU06 | Consultar la información detallada de coleccionista | 3 |   |   | X | * primera <br> * segunda <br> * tercera <br>
+6 | [HU06](https://github.com/alejofig/VinilosApp/wiki/HU06) | Consultar la información detallada de coleccionista | 3 |   |   | X | * primera <br> * segunda <br> * tercera <br>
 7 | [HU07](https://github.com/alejofig/VinilosApp/wiki/HU07---Crear-un-%C3%A1lbum) | Crear un álbum | 5 |   |  X |  | * primera <br> * segunda <br> * tercera <br>
 8 | [HU08](https://github.com/alejofig/VinilosApp/wiki/HU08---Asociar-tracks-con-un-%C3%A1lbum) | Asociar tracks con un álbum | 5 |   |   | X | * primera <br> * segunda <br> * tercera <br>
 
