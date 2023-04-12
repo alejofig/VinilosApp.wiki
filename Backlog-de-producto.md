@@ -5,7 +5,7 @@ Estimación del cálculo de velocidad para el sprint [calculo_velocidad]()
 
 Prioridad | Id | Historia | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Tareas
 -- | -- | -- | -- | -- | -- | -- | --
-1 | HU01 | Consultar catálogo de álbumes | 3 | X |   |  | * primera <br> * segunda <br> * tercera <br>
+1 | HU01 | Consultar catálogo de álbumes | 3 | X |   |  | * Consumir el endpoint <br> * Desarrollar los componentes graficos <br> * Pruebas Unitarias <br>
 2 | HU02 | Consultar la información detallada de un álbum | 3 | X |   |  | * Consumir el endpoint <br> * Desarrollar los componentes graficos <br> * Pruebas Unitarias <br>
 3 | HU03 | Consultar el listado de artistas | 3 |  X |  |  | * primera <br> * segunda <br> * tercera <br>
 4 | HU04 | Consultar la información detallada de un artista | 3 |   | X |  | * primera <br> * segunda <br> * tercera <br>
