@@ -7,8 +7,8 @@
 
 ## Tareas
 
-* Agregar la propiedad comentario al modelo album.
-* Asociar comentario con el album.
+* Agregar la propiedad comentario al modelo álbum.
+* Asociar comentario con el álbum.
 * Crear componente gráfico según el mockup realizado.
 * Realizar pruebas unitarias según la estrategia de pruebas.
  
