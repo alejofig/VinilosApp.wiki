@@ -11,7 +11,9 @@
 | | Al hacer click sobre el nombre del artista se debe navegar al detalle del artista |
 | | Al final de la aplicación se deben ver los controles para navegar en la aplicación|
 | | El diseño debe seguir los lineamientos del mockup| 
-| Mockups                 | xx |
+| Mockups                 |
+![image](https://user-images.githubusercontent.com/32364385/231910975-08a078fb-ad6f-464b-a66a-eeea4ef5ce67.png)
+ |
 | Autor                   | [Juan Camilo Ramirez - @jcamilorg](https://github.com/jcamilorg)              | 
 
 
