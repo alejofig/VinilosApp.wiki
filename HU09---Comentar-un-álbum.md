@@ -8,7 +8,7 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Completo      | :heavy_check_mark: La historia esta completa porque contiene lo necesario para cumplir con su objetivo. | [Juan Camilo Ramirez - @jcamilorg ](https://github.com/jcamilorg) |
+| Completo      | :heavy_check_mark: La historia esta completa porque contiene lo necesario para cumplir con su objetivo. pero falta criterios de aceptación| [Juan Camilo Ramirez - @jcamilorg ](https://github.com/jcamilorg) |
 | Consistente   | :heavy_check_mark: La historia es consistente porque no presenta contradicciones ni inconsistencias | [Juan Camilo Ramirez - @jcamilorg ](https://github.com/jcamilorg)  |
 | Negociable    | :heavy_check_mark: La historia es negociable porque se presenta como necesaria | [Juan Camilo Ramirez - @jcamilorg ](https://github.com/jcamilorg)  |
 | Valiosa       | :heavy_check_mark: La historia genera valor al cliente porque cubre un requerimiento necesario | [Juan Camilo Ramirez - @jcamilorg ](https://github.com/jcamilorg)  |
