@@ -1,7 +1,12 @@
 |Identificador|HU09|
 |---|---|
 |Descripción|Como coleccionista quiero comentar un álbum para dar a conocer mi opinión|
-|Criterios de aceptación||
+|Criterios de aceptación|Dado que estoy en la pantalla de comentar un álbum se debe mostrar la portada del álbum, el nombre y el artista.|
+|| Dado que estoy en la pantalla de comentar un álbum debe existir una entrada para el campo comentario.|
+||Dado que estoy en la pantalla de comentar un álbum debe existir un boton para comentar álbum.|
+||Dado que estoy en la pantalla de comentar un álbum, cuando se de click en el botón comentar, se deben validar: <br>- Comentario: No debe estar vacía. No debe superar 280 caracteres.|
+||Dado que estoy en la pantalla de comentar un álbum, cuando se de click en el botón comentar, si alguna de las validaciones genera algún error se debe reportar al usuario por pantalla el mismo.|
+||Dado que estoy en la pantalla de comentar un álbum, cuando se de click en el botón comentar y no se presente ningún error se debe añadir el nuevo comentario al álbum.|
 |Mockups|![Comentar album](https://user-images.githubusercontent.com/39011208/229372589-c14530ff-80bd-49fa-adb4-1c390df50834.png)|
 |Autor|a.alvarezh2@uniandes.edu.co|
 
