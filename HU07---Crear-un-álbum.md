@@ -6,7 +6,7 @@
 ||Dado que estoy en la pantalla de creación de álbumes, cuando se de click en el botón crear, se deben validar los siguientes campos: <br> - Nombre: No debe estar vacío. No debe superar 50 caracteres. <br> - Fecha: No debe estar vacía. Debe ser una fecha menor a la actual. <br> - Genero: No debe estar vacío. <br> - Descripción: No debe estar vacía. No debe superar 280 caracteres.|
 ||Dado que estoy en la pantalla de creación de álbumes, cuando se de click en el botón crear, si alguna de las validaciones genera algún error se debe reportar al usuario por pantalla el mismo.|
 ||Dado que estoy en la pantalla de creación de álbumes,  cuando se de click en el botón crear y no se presente ningún error se debe añadir el nuevo albúm a la base de datos |
-|Mockups|![Crear album](https://user-images.githubusercontent.com/39011208/229371980-4fd4200b-95b3-4339-a171-e024820447be.png)|
+|Mockups|![Crear album (1)](https://user-images.githubusercontent.com/39011208/232314849-04c31d7e-19f3-4366-88ed-b7c5631786b3.png)|
 |Autor|a.alvarezh2@uniandes.edu.co|
 
 ### Revisión
