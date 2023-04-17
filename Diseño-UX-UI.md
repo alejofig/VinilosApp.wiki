@@ -1,1 +1,1 @@
-* Prototipo: [Ver en Figma](https://www.figma.com/file/a8YFbXGrooqcHc6JdXzcVY/VinilosAPP?node-id=7%3A62&t=4QcU5ftFZ3l7ASsA-1)
+* Prototipo: [Ver en Figma](https://www.figma.com/proto/a8YFbXGrooqcHc6JdXzcVY/VinilosAPP?node-id=16-303&scaling=scale-down&page-id=13%3A368&starting-point-node-id=16%3A303)
