@@ -9,6 +9,7 @@
 * [Diseño UX/UI](https://github.com/alejofig/VinilosApp/wiki/Dise%C3%B1o-UX-UI)
 * [Acta 1](https://uniandes-my.sharepoint.com/:w:/g/personal/b_mejial_uniandes_edu_co/EUQ9F8NSAotHr2pJPx-WoPgBKsi1HSAnL63_9Eiepq9yWA?e=dm8iWE)
 * [Acta 2](https://uniandes-my.sharepoint.com/:w:/g/personal/b_mejial_uniandes_edu_co/ETJCygSm_tBGsswtUqnODn4Bg559H_Q71lcOaT8V1ssmtQ?e=sczgO6)
+* [Acta 3] (https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EQZXQwuLuZpHgHTXIy--PnwBPWMl70a6SanNvGB5HSCdBA?e=RGB4aF)
 
 
 
