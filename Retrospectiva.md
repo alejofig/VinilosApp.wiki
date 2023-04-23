@@ -3,6 +3,7 @@ Enlace al tablero en MIRO https://miro.com/app/board/uXjVMRFL6M4=/?share_link_id
 
 # Reflexión individual
 
+![image](https://user-images.githubusercontent.com/111938579/233867119-42cae7b9-708d-4212-8a7b-23c160bbbaa3.png)
 
 
 
