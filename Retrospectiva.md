@@ -12,6 +12,7 @@ Enlace al tablero en MIRO https://miro.com/app/board/uXjVMRFL6M4=/?share_link_id
 
 
 # Votación
+![image](https://user-images.githubusercontent.com/111938579/233867399-2f2cefa5-ac09-4fd6-813b-1774fed7af5c.png)
 
 
 
