@@ -17,3 +17,4 @@ Enlace al tablero en MIRO https://miro.com/app/board/uXjVMRFL6M4=/?share_link_id
 
 
 # Compromisos y acciones de mejora
+![image](https://user-images.githubusercontent.com/111938579/233867664-7d5ddf3c-b776-4cca-83a9-d15d17074a81.png)
