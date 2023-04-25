@@ -16,6 +16,7 @@
 
 #### Sprint 1
 * [Acta 3](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EQZXQwuLuZpHgHTXIy--PnwBPWMl70a6SanNvGB5HSCdBA?e=RGB4aF)
+* [Acta 4](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/Ec2rksHNKU9Mv2ZB-q9O46cBmbEQhEiA_8UalSxMiwYIAA?e=HtGSKI)
 
 * * *
 
