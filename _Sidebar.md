@@ -1,5 +1,6 @@
 #### [Home]()
 
+* [GitFlow](https://github.com/alejofig/VinilosApp/wiki/GitFlow)
 * * *
 
 #### Inception
