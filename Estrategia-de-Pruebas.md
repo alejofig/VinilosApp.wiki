@@ -12,6 +12,7 @@ Para ver el **diseño arquitectónico** vaya al siguiente [Enlace](https://githu
 ## 2.1 Objetivos
 ## 2.2 Duración de la iteración de pruebas
 ## 2.3 Presupuesto de pruebas
+El presupuesto con el que se cuenta está conformado de la siguiente manera:  
 ## 2.3.1 Recursos Humanos 
 Recurso| Experiencia | Disponibilidad
 -- | -- | --
