@@ -17,7 +17,7 @@ Recurso| Experiencia | Disponibilidad
 -- | -- | --
 Alejandro Figueroa | Desarrollador Backend con conocimientos en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
 Juan Ramirez|   Desarrollador Fontend con conocimientos en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
-Beatriz Mejia|  | Ingeniero funcional con conocimientos en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |   
+Beatriz Mejia|  Ingeniero funcional con conocimientos en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |   
 Alberto Alvarez | Desarrollador Backend con conocimientos en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
 
 ## 2.3.2 Recursos Computacionales 
