@@ -1,14 +1,25 @@
 # 1. Aplicación Bajo Pruebas 
-## 1.1 Nombre Aplicación: VinilosApp
-## 1.2 Versión:  
-## 1.3 Descripción:  
-## 1.4 Funcionalidades Core:
+Recurso| Experiencia | Disponibilidad
+-- | -- 
+Nombre Aplicación | VinilosApp
+Versión | 1.0 
+Descripción |   
+Funcionalidades Core |
+
+Para ver el **diseño arquitectónico** vaya al siguiente enlace 
 
 # 2. Contexto de la estrategia de pruebas 
 ## 2.1 Objetivos
 ## 2.2 Duración de la iteración de pruebas
 ## 2.3 Presupuesto de pruebas
 ## 2.3.1 Recursos Humanos 
+Recurso| Experiencia | Disponibilidad
+-- | -- | --
+Alejandro Figueroa | Desarrollador Backend con conocimientos en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
+Juan Ramirez|   |  |
+Beatriz Mejia|  |   |
+Alberto Alvarez |   |   |
+
 ## 2.3.2 Recursos Computacionales 
 ## 2.3.3 Recursos Económicos para la contratación de servicios/personal
 ## 2.4 TNT (Técnicas, Niveles y Tipos) de pruebas
