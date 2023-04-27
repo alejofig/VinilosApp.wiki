@@ -31,7 +31,10 @@ xx | xx
 xx | xx
 
 ## 2.3.3 Recursos Económicos para la contratación de servicios/personal
+No aplica para este proyecto
+
 ## 2.4 TNT (Técnicas, Niveles y Tipos) de pruebas
+
 ## 2.5 Distribución de Esfuerzo
 
 
