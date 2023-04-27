@@ -16,11 +16,19 @@ Para ver el **diseño arquitectónico** vaya al siguiente [Enlace](https://githu
 Recurso| Experiencia | Disponibilidad
 -- | -- | --
 Alejandro Figueroa | Desarrollador Backend con conocimientos en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
-Juan Ramirez|   |  |
-Beatriz Mejia|  |   |
-Alberto Alvarez |   |   |
+Juan Ramirez|   |  Desarrollador Fontend con conocimientos en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
+Beatriz Mejia|  | Ingeniero funcional con conocimientos en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |   
+Alberto Alvarez | Desarrollador Backend con conocimientos en pruebas unitarias y E2E automatizadas para aplicaciones web. | 8h |
 
 ## 2.3.2 Recursos Computacionales 
+Cada ingeniero cuenta con un recurso propio computacional con las siguientes características:
+Recurso| Características
+-- | --
+HP Pavilion Laptop | Intel Core i5 - RAM 8GB - Disco SSD 256 GB
+xx | xx
+xx | xx
+xx | xx
+
 ## 2.3.3 Recursos Económicos para la contratación de servicios/personal
 ## 2.4 TNT (Técnicas, Niveles y Tipos) de pruebas
 ## 2.5 Distribución de Esfuerzo
