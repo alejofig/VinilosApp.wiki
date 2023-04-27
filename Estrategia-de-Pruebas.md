@@ -11,8 +11,8 @@ Para ver el **diseño arquitectónico** vaya al siguiente [Enlace](https://githu
 # 2. Contexto de la estrategia de pruebas 
 ## 2.1 Objetivos
 ## 2.2 Duración de la iteración de pruebas
-Inicio: 17/04/2023
-Fin: 30/04/2023
+* Inicio: 17/04/2023
+* Fin: 30/04/2023
 
 ## 2.3 Presupuesto de pruebas
 El presupuesto con el que se cuenta está conformado de la siguiente manera:  
