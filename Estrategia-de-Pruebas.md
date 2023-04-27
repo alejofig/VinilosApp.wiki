@@ -1,12 +1,12 @@
 # 1. Aplicación Bajo Pruebas 
-Recurso| Experiencia | Disponibilidad
+Item | Descripción 
 -- | -- 
 Nombre Aplicación | VinilosApp
 Versión | 1.0 
 Descripción |   
 Funcionalidades Core |
 
-Para ver el **diseño arquitectónico** vaya al siguiente enlace 
+Para ver el **diseño arquitectónico** vaya al siguiente enlace https://github.com/alejofig/VinilosApp/wiki/Dise%C3%B1o-Arquitect%C3%B3nico
 
 # 2. Contexto de la estrategia de pruebas 
 ## 2.1 Objetivos
