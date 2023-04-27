@@ -18,6 +18,12 @@
 #### Sprint 1
 * [Acta 3](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EQZXQwuLuZpHgHTXIy--PnwBPWMl70a6SanNvGB5HSCdBA?e=RGB4aF)
 * [Acta 4](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/Ec2rksHNKU9Mv2ZB-q9O46cBmbEQhEiA_8UalSxMiwYIAA?e=HtGSKI)
+[Diseño Arquitectónico](https://github.com/alejofig/VinilosApp/wiki/Diseño-Arquitectónico)
+[Estrategia de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Estrategia-de-Pruebas)
+[Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-Pruebas)
+[Scripts Expresso](https://github.com/alejofig/VinilosApp/wiki/Scripts-Expresso)
+[Reporte Defectos](https://github.com/alejofig/VinilosApp/wiki/Reporte-Defectos)
+
 
 * * *
 
