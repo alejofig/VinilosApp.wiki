@@ -50,6 +50,14 @@ Sistema | Funcional | Pruebas E2E manuales | 1
 
 
 ## 2.5 Distribución de Esfuerzo
+16 horas cada semana durante dos semanas: 32 horas hombre en total
 
+Semana | Duración | Actividad
+-- | -- | -- 
+1 | 2h | Definir estrategia de pruebas
+1 | | Definir pruebas E2E para las historias de usuario del sprint
+2 | | Realizar pruebas E2E para las historias de usuario del sprint
+2 | | Analizar los resultados de las pruebas E2E para las historias de usuario del sprint
+ 
 
 
