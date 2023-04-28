@@ -39,6 +39,17 @@ No aplica para este proyecto
 
 ## 2.4 TNT (Técnicas, Niveles y Tipos) de pruebas
 
+Nivel | Tipo | Técnica | Objetivo
+-- | -- | -- | --
+Sistema | Funcional | Pruebas E2E manuales | 1
+
+Nivel- Sistema:
+Tipo- Funcional: Las pruebas funcionales se realizan con el fin de cumplir el objetivo 1 el cual busca evaluar las funcionalidades Core (funcionalidades principales para el usuario) para validar que el sistema cumpla con lo esperado 
+
+<!--EndFragment-->
+</body>
+</html>
+
 ## 2.5 Distribución de Esfuerzo
 
 
