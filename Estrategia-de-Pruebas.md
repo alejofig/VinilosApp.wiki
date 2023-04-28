@@ -10,7 +10,7 @@ Para ver el **diseño arquitectónico** vaya al siguiente [Enlace](https://githu
 
 # 2. Contexto de la estrategia de pruebas 
 ## 2.1 Objetivos
-Realizar pruebas manuales de extremo a extremo para de validar las Historias de Usuario implementadas en el primer sprint.
+Realizar pruebas manuales de extremo a extremo para de validar el funcionamientos de las Historias de Usuario implementadas en el primer sprint.
 ## 2.2 Duración de la iteración de pruebas
 * Inicio: 17/04/2023
 * Fin: 30/04/2023
