@@ -4,13 +4,14 @@ Item | Descripción
 Nombre Aplicación | VinilosApp
 Versión | 1.0 
 Descripción | La compañía The Software Design Company ha desarrollado una versión para dispositivos móviles de su aplicación Vinilos, la cual utiliza una API Rest previamente implementada con las mismas funciones que la versión web de Vinilos  
-Funcionalidades Core | En el transcurso del sprint inicial del desarrollo de la aplicación, se llevan a cabo las siguientes tareas correspondientes a las historias de usuario: acceder al catálogo de álbumes, obtener información detallada sobre un álbum en particular y visualizar el listado de artistas
+Funcionalidades Core | En el transcurso del sprint inicial del desarrollo de la aplicación, se consideran las siguientes funcionalidades: acceder al catálogo de álbumes, obtener información detallada sobre un álbum en particular y visualizar el listado de artistas
 
 Para ver el **diseño arquitectónico** vaya al siguiente [Enlace](https://github.com/alejofig/VinilosApp/wiki/Dise%C3%B1o-Arquitect%C3%B3nico) 
 
 # 2. Contexto de la estrategia de pruebas 
 ## 2.1 Objetivos
-Realizar pruebas manuales de extremo a extremo para de validar el funcionamientos de las Historias de Usuario implementadas en el primer sprint.
+2.1.1 Realizar pruebas manuales de extremo a extremo para de validar el funcionamientos de las Historias de Usuario implementadas en el primer sprint.
+
 ## 2.2 Duración de la iteración de pruebas
 * Inicio: 17/04/2023
 * Fin: 30/04/2023
@@ -43,9 +44,9 @@ Nivel | Tipo | Técnica | Objetivo
 -- | -- | -- | --
 Sistema | Funcional | Pruebas E2E manuales | 1
 
-Nivel- Sistema:
-Tipo- Funcional: Las pruebas funcionales se realizan con el fin de cumplir el objetivo 1 el cual busca evaluar las funcionalidades Core (funcionalidades principales para el usuario) para validar que el sistema cumpla con lo esperado 
-
+* Nivel- Sistema:
+* Tipo- Funcional: Las pruebas funcionales se realizan con el fin de cumplir el objetivo 1 el cual busca evaluar las funcionalidades Core (funcionalidades principales para el usuario) para validar que el sistema cumpla con lo esperado 
+* Técnica- Pruebas E2E manuales: Debido a la naturaleza de algunas pruebas el costo y tiempo para automatizarlas por los ingenieros puede ser mayor al estimado por lo que se usan pruebas manuales
 
 
 ## 2.5 Distribución de Esfuerzo
