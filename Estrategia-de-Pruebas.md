@@ -44,7 +44,7 @@ Nivel | Tipo | Técnica | Objetivo
 -- | -- | -- | --
 Sistema | Funcional | Pruebas E2E manuales | 1
 
-* Nivel- Sistema:
+* Nivel- Sistema: se evalúa la aplicación en su conjunto para comprobar si cumple con los requisitos y especificaciones del usuario
 * Tipo- Funcional: Las pruebas funcionales se realizan con el fin de cumplir el objetivo 1 el cual busca evaluar las funcionalidades Core (funcionalidades principales para el usuario) para validar que el sistema cumpla con lo esperado 
 * Técnica- Pruebas E2E manuales: Debido a la naturaleza de algunas pruebas el costo y tiempo para automatizarlas por los ingenieros puede ser mayor al estimado por lo que se usan pruebas manuales
 
