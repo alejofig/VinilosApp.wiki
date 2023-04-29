@@ -11,8 +11,8 @@ AP04 | (---Aqui poner lo de Alejo ---)
 
 ID | Fecha | Tester | Funcionalidad | Técnica | Tipo | Ambiente de pruebas
 -- | -- | -- | -- | -- | -- | --  
-CP01 | 29/04/2023 | Alberto Álvarez | HU01- Consultar catálogo de álbumes |Pruebas E2E manuales | Funcional | AP01
-CP01 | 29/04/2023 | Beatriz Mejia| Consultar la información detallada de un álbum |Pruebas E2E manuales | Funcional | AP02
-CP01 | 29/04/2023 | Juan Ramírez| HU02- Consultar la información detallada de un álbum |Pruebas E2E manuales | Funcional | AP03
-CP01 | 29/04/2023 | Alejandro Figueroa| HU03- Consultar el listado de artistas |Pruebas E2E manuales | Funcional | AP04
+[CP01](https://github.com/alejofig/VinilosApp/wiki/CP01) | 29/04/2023 | Alberto Álvarez | HU01- Consultar catálogo de álbumes |Pruebas E2E manuales | Funcional | AP01
+[CP02](https://github.com/alejofig/VinilosApp/wiki/CP02)  | 29/04/2023 | Beatriz Mejia| Consultar la información detallada de un álbum |Pruebas E2E manuales | Funcional | AP02
+[CP03](https://github.com/alejofig/VinilosApp/wiki/CP03) | 29/04/2023 | Juan Ramírez| HU02- Consultar la información detallada de un álbum |Pruebas E2E manuales | Funcional | AP03
+[CP04](https://github.com/alejofig/VinilosApp/wiki/CP04) | 29/04/2023 | Alejandro Figueroa| HU03- Consultar el listado de artistas |Pruebas E2E manuales | Funcional | AP04
 
