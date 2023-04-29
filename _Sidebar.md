@@ -21,8 +21,6 @@
 * [Diseño Arquitectónico](https://github.com/alejofig/VinilosApp/wiki/Diseño-Arquitectónico)
 * [Estrategia de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Estrategia-de-Pruebas)
 * [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-Pruebas)
-* [Scripts Expresso](https://github.com/alejofig/VinilosApp/wiki/Scripts-Expresso)
-* [Reporte Defectos](https://github.com/alejofig/VinilosApp/wiki/Reporte-Defectos)
 
 
 * * *
