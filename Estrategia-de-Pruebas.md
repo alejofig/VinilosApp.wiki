@@ -31,9 +31,9 @@ Cada ingeniero cuenta con un recurso propio computacional con las siguientes car
 Recurso| Características
 -- | --
 HP Pavilion Laptop | Intel Core i5 - RAM 8GB - Disco SSD 256 GB
-xx | xx
-xx | xx
-xx | xx
+xx | --Albert--
+xx | --Juan--
+xx | --Camilo--
 
 ## 2.3.3 Recursos Económicos para la contratación de servicios/personal
 No aplica para este proyecto
