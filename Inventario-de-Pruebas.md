@@ -1,4 +1,13 @@
-Casos de prueba
+# Ambientes de pruebas
+Ambiente de prueba | Características
+-- | ..
+AP01 | (---Aqui poner lo de Albert ---)
+AP02 | Emulador Pixel 2 XL API 33 / Intel Core i5 - RAM 8GB - Disco SSD 256 GB
+AP03 | (---Aqui poner lo de Juan---)
+AP04 | (---Aqui poner lo de Alejo ---)
 
-ID | Fecha | Tester | Funcionalidad | Tecnica | Tipo | Ambiente de pruebas
+
+# Casos de prueba
+
+ID | Fecha | Tester | Funcionalidad | Técnica | Tipo | Ambiente de pruebas
 -- | -- | -- | -- | -- | -- | --  
