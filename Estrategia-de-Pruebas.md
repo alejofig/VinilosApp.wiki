@@ -31,7 +31,7 @@ Cada ingeniero cuenta con un recurso propio computacional con las siguientes car
 Recurso| Características
 -- | --
 HP Pavilion Laptop | Intel Core i5 - RAM 8GB - Disco SSD 256 GB
-xx | --Albert--
+MateBook X Pro | Intel Core i7 - RAM 16GB - Disco SSD 1TB
 xx | --Juan--
 Macbook Pro | M1 pro - RAM 16 GB - Disco SSD 1TB
 
