@@ -33,7 +33,7 @@ Recurso| Características
 HP Pavilion Laptop | Intel Core i5 - RAM 8GB - Disco SSD 256 GB
 xx | --Albert--
 xx | --Juan--
-xx | --Camilo--
+Macbook Pro | M1 pro - RAM 16 GB - Disco SSD 1TB
 
 ## 2.3.3 Recursos Económicos para la contratación de servicios/personal
 No aplica para este proyecto
