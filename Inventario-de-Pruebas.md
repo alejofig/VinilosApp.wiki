@@ -4,7 +4,7 @@ Ambiente de prueba | Características
 AP01 | (---Aqui poner lo de Albert ---)
 AP02 | Emulador Pixel 2 XL API 33 / Intel Core i5 - RAM 8GB - Disco SSD 256 GB / Windows 10 Home Single Language 22 H2
 AP03 | (---Aqui poner lo de Juan---)
-AP04 | (---Aqui poner lo de Alejo ---)
+AP04 | Emulador Pixel 5 API UpsideDownCake / Apple M1 pro - RAM 16gb - Disco SSD 1TB / macOS 13.2.1 (22D68)
 
 
 # Casos de prueba
