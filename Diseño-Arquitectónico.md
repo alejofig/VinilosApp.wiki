@@ -9,3 +9,4 @@
 
 
 # Diagrama de componentes
+<img width="580" alt="image" src="https://user-images.githubusercontent.com/32213352/235392947-c32cf097-120f-4050-a0ba-a5aee4777978.png">
