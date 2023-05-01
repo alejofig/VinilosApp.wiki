@@ -32,7 +32,7 @@ Recurso| Características
 -- | --
 HP Pavilion Laptop | Intel Core i5 - RAM 8GB - Disco SSD 256 GB
 MateBook X Pro | Intel Core i7 - RAM 16GB - Disco SSD 1TB
-xx | --Juan--
+xx | Intel Core i5 - RAM 16GB - Disco SSD 250 - Disco HHD 2T
 Macbook Pro | M1 pro - RAM 16 GB - Disco SSD 1TB
 
 ## 2.3.3 Recursos Económicos para la contratación de servicios/personal
