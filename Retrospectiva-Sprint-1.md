@@ -10,6 +10,7 @@ Enlace al tablero en MIRO https://miro.com/app/board/uXjVMNKetw4=/?share_link_id
 
 
 # Votación
+![image](https://user-images.githubusercontent.com/111938579/235572367-a3c0e051-c021-4c71-b73e-c6385c17e4ab.png)
 
 
 # Compromisos y acciones de mejora
