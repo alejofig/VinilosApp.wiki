@@ -10,7 +10,7 @@
 * [Diseño UX/UI](https://github.com/alejofig/VinilosApp/wiki/Dise%C3%B1o-UX-UI)
 * [Acta 1](https://uniandes-my.sharepoint.com/:w:/g/personal/b_mejial_uniandes_edu_co/EUQ9F8NSAotHr2pJPx-WoPgBKsi1HSAnL63_9Eiepq9yWA?e=dm8iWE)
 * [Acta 2](https://uniandes-my.sharepoint.com/:w:/g/personal/b_mejial_uniandes_edu_co/ETJCygSm_tBGsswtUqnODn4Bg559H_Q71lcOaT8V1ssmtQ?e=sczgO6)
-* [Restrospectiva](https://github.com/alejofig/VinilosApp/wiki/retrospectiva)
+* [Retrospectiva](https://github.com/alejofig/VinilosApp/wiki/retrospectiva)
 
 
 * * *
@@ -21,12 +21,13 @@
 * [Diseño Arquitectónico](https://github.com/alejofig/VinilosApp/wiki/Diseño-Arquitectónico)
 * [Estrategia de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Estrategia-de-Pruebas)
 * [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-Pruebas)
-* [Restrospectiva Sprint 1](https://github.com/alejofig/VinilosApp/wiki/retrospectiva-sprint-1)
+* [Retrospectiva Sprint 1](https://github.com/alejofig/VinilosApp/wiki/retrospectiva-sprint-1)
 
 
 * * *
 
 #### Sprint 2
+* [Acta 5](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EbOBpsbhuTdKnczrzx9ak74B_dq8riZ9iWmQ5kaDGSBCzw?e=qcU6An)
 
 * * *
 
