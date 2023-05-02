@@ -6,6 +6,7 @@ Enlace al tablero en MIRO https://miro.com/app/board/uXjVMNKetw4=/?share_link_id
 
 
 # Puesta en Común
+![image](https://user-images.githubusercontent.com/111938579/235572072-4813a7a5-6235-4d9c-ae74-fad166d04216.png)
 
 
 # Votación
