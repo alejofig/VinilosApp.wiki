@@ -21,6 +21,7 @@
 * [Diseño Arquitectónico](https://github.com/alejofig/VinilosApp/wiki/Diseño-Arquitectónico)
 * [Estrategia de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Estrategia-de-Pruebas)
 * [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-Pruebas)
+* [Restrospectiva Sprint 1](https://github.com/alejofig/VinilosApp/wiki/retrospectiva-sprint-1)
 
 
 * * *
