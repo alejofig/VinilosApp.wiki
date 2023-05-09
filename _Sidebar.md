@@ -23,7 +23,7 @@
 * [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-Pruebas)
 * [Retrospectiva Sprint 1](https://github.com/alejofig/VinilosApp/wiki/retrospectiva-sprint-1)
 * [Reflexión Estimación S1](https://github.com/alejofig/VinilosApp/wiki/Reflexi%C3%B3n-Estimaci%C3%B3n-Sprint-1)
-*[Burn Down Chart S1](https://github.com/alejofig/VinilosApp/wiki/Burn-Down-Chart-S1)
+* [Burn Down Chart S1](https://github.com/alejofig/VinilosApp/wiki/Burn-Down-Chart-S1)
 
 * * *
 
