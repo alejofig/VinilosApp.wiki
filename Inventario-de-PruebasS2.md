@@ -12,6 +12,6 @@ AP04 | Emulador Pixel 5 API UpsideDownCake / Apple M1 pro - RAM 16gb - Disco SSD
 ID | Fecha | Tester | Funcionalidad | Técnica | Tipo | Ambiente de pruebas
 -- | -- | -- | -- | -- | -- | --  
 [PM01]() | 13/05/2023 |  Alejandro Figueroa | HU04- Consultar la información detallada de un artista |Pruebas E2E manuales | Funcional | AP01
-[PM02]()  | 13/05/2023 | Beatriz Mejia| HU07- Crear un álbum |Pruebas E2E manuales | Funcional | AP02
+[PM02](https://github.com/alejofig/VinilosApp/wiki/PM02)  | 13/05/2023 | Beatriz Mejia| HU07- Crear un álbum |Pruebas E2E manuales | Funcional | AP02
 [PM03]() | 13/05/2023 | Juan Ramírez| HU07- Crear un álbum  |Pruebas E2E manuales | Funcional | AP03
 [PM04]() | 13/05/2023 | Alberto Álvarez| HU07- Crear un álbum  |Pruebas E2E manuales | Funcional | AP04
