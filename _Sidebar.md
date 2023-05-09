@@ -22,8 +22,8 @@
 * [Estrategia de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Estrategia-de-Pruebas)
 * [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-Pruebas)
 * [Retrospectiva Sprint 1](https://github.com/alejofig/VinilosApp/wiki/retrospectiva-sprint-1)
-* [Reflexión Estimación S1](https://github.com/alejofig/VinilosApp/wiki/Reflexi%C3%B3n-Estimaci%C3%B3n-Sprint-1)
-* [Burn Down Chart S1](https://github.com/alejofig/VinilosApp/wiki/Burn-Down-Chart-S1)
+* [Burn Down Chart y Reflexión Estimación S1](https://github.com/alejofig/VinilosApp/wiki/Burn-Down-Chart-S1)
+
 
 * * *
 
@@ -33,7 +33,8 @@
 * [Diseño Arquitectónico](https://github.com/alejofig/VinilosApp/wiki/Diseño-ArquitectónicoS2)
 * [Estrategia de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Estrategia-de-Pruebas-Sprint-2)
 * [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-PruebasS2)
-
+* [Reporte del perfilamiento](https://github.com/alejofig/VinilosApp/wiki/Reporte-del-perfilamiento)
+* [Micro optimizaciones](https://github.com/alejofig/VinilosApp/wiki/Micro-optimizaciones)
 * * *
 
 #### Sprint 3
