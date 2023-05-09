@@ -52,8 +52,9 @@ Sistema | Funcional | Pruebas E2E automatizadas - Espresso | 2
 
 Semana | Duración | Actividad
 -- | -- | -- 
-1 | 2h | Definir estrategia de pruebas
-1 | 2h| Definir pruebas E2E para las historias de usuario del sprint
+1 | 0.5h | Definir estrategia de pruebas
+1 | 3.5h | Realizar codelabs/tutoriales 
+2 | 1h| Definir pruebas E2E para las historias de usuario del sprint
 2 | 2h| Realizar pruebas E2E para las historias de usuario del sprint
-2 | 2h| Analizar los resultados de las pruebas E2E para las historias de usuario del sprint
+2 | 1h| Analizar los resultados de las pruebas E2E para las historias de usuario del sprint
  
