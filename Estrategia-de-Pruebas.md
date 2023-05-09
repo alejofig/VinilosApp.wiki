@@ -4,7 +4,7 @@ Item | Descripción
 Nombre Aplicación | VinilosApp
 Versión | 1.0 
 Descripción | La compañía The Software Design Company ha desarrollado una versión para dispositivos móviles de su aplicación Vinilos, la cual utiliza una API Rest previamente implementada con las mismas funciones que la versión web de Vinilos  
-Funcionalidades Core | En el transcurso del sprint inicial del desarrollo de la aplicación, se consideran las siguientes funcionalidades: crear un álbum y obtener información detallada sobre un artista en particular 
+Funcionalidades Core | En el transcurso del sprint inicial del desarrollo de la aplicación, se consideran las siguientes funcionalidades: acceder al catálogo de álbumes, obtener información detallada sobre un álbum en particular y visualizar el listado de artistas 
 
 Para ver el **diseño arquitectónico** vaya al siguiente [Enlace](https://github.com/alejofig/VinilosApp/wiki/Dise%C3%B1o-Arquitect%C3%B3nico) 
 
