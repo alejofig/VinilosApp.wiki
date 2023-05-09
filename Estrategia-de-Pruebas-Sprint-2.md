@@ -13,8 +13,8 @@ Para ver el **diseño arquitectónico** vaya al siguiente [Enlace](https://githu
 2.1.1 Realizar pruebas manuales de extremo a extremo para de validar el funcionamientos de las Historias de Usuario implementadas en el primer sprint.
 
 ## 2.2 Duración de la iteración de pruebas
-* Inicio: 17/04/2023
-* Fin: 30/04/2023
+* Inicio: 01/05/2023
+* Fin: 14/05/2023
 
 ## 2.3 Presupuesto de pruebas
 El presupuesto con el que se cuenta está conformado de la siguiente manera:  
