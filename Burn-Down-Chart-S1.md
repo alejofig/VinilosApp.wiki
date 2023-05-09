@@ -1,4 +1,4 @@
-# Burndown chart sprint 2
+# Burndown chart sprint 1
 
 
 # Reflexión estimación de velocidad
