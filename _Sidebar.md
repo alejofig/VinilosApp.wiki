@@ -11,7 +11,7 @@
 * [Acta 1](https://uniandes-my.sharepoint.com/:w:/g/personal/b_mejial_uniandes_edu_co/EUQ9F8NSAotHr2pJPx-WoPgBKsi1HSAnL63_9Eiepq9yWA?e=dm8iWE)
 * [Acta 2](https://uniandes-my.sharepoint.com/:w:/g/personal/b_mejial_uniandes_edu_co/ETJCygSm_tBGsswtUqnODn4Bg559H_Q71lcOaT8V1ssmtQ?e=sczgO6)
 * [Retrospectiva](https://github.com/alejofig/VinilosApp/wiki/retrospectiva)
-* [Reflexión Estimación S1](https://github.com/alejofig/VinilosApp/wiki/Reflexi%C3%B3n-Estimaci%C3%B3n-Sprint-1)
+
 
 * * *
 
@@ -22,7 +22,7 @@
 * [Estrategia de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Estrategia-de-Pruebas)
 * [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-Pruebas)
 * [Retrospectiva Sprint 1](https://github.com/alejofig/VinilosApp/wiki/retrospectiva-sprint-1)
-
+* [Reflexión Estimación S1](https://github.com/alejofig/VinilosApp/wiki/Reflexi%C3%B3n-Estimaci%C3%B3n-Sprint-1)
 
 * * *
 
