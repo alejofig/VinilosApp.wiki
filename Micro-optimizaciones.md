@@ -1,1 +1,1 @@
-xx
+# Optimizaciones de performace con la herramienta Lint de Android
