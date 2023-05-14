@@ -10,3 +10,5 @@
 
 # Diagrama de componentes
 
+![image](https://github.com/alejofig/VinilosApp/assets/32213352/b866f3bb-1e13-403f-a70c-a3afb9dfc3e5)
+
