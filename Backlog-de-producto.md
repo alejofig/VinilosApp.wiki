@@ -1,7 +1,7 @@
 # Backlog de producto
 
 
-Estimación del cálculo de velocidad para el sprint [calculo_velocidad]()
+Estimación del cálculo de velocidad para el sprint [calculo_velocidad](https://uniandes-my.sharepoint.com/:x:/g/personal/b_mejial_uniandes_edu_co/ERcVf68hOvlOvIyf_l8JNU4Bgw0Jc4ZFlQ5LWvZA7LRNcA?e=gdFSVb)
 
 Prioridad | Id | Historia | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Tareas
 -- | -- | -- | -- | -- | -- | -- | --
