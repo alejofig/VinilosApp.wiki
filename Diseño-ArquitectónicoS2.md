@@ -5,6 +5,8 @@
 
 
 # Diagrama de paquetes
+# Diagrama de paquetes
+![Modelos](https://user-images.githubusercontent.com/32364385/235392168-db0976b5-1c94-4bf7-b388-f42ac9e35a70.png)
 
 
 
