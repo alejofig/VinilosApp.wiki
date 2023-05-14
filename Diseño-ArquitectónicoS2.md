@@ -5,8 +5,7 @@
 
 
 # Diagrama de paquetes
-# Diagrama de paquetes
-![Modelos](https://user-images.githubusercontent.com/32364385/235392168-db0976b5-1c94-4bf7-b388-f42ac9e35a70.png)
+![image](https://github.com/alejofig/VinilosApp/assets/32364385/c1e40975-8d6d-4576-993f-ae92427c36d3)
 
 
 
