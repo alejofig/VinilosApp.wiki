@@ -17,5 +17,5 @@ ID | Fecha | Tester | Funcionalidad | Técnica | Tipo | Ambiente de pruebas
 [PA02](https://github.com/alejofig/VinilosApp/wiki/PA02) | 13/05/2023 |  Beatriz Mejia | HU02- Consultar la información detallada de un álbum |Pruebas E2E automatizadas - Espresso | Funcional | AP02
 [PA03](https://github.com/alejofig/VinilosApp/wiki/PA03) | 13/05/2023 |  Alejandro Figueroa | HU03- Consultar el listado de artistas |Pruebas E2E automatizadas - Espresso | Funcional | AP01
 [PA04](https://github.com/alejofig/VinilosApp/wiki/PA04) | 13/05/2023 |  Alejandro Figueroa | HU04- Consultar la información detallada de un artista |Pruebas E2E automatizadas - Espresso | Funcional | AP01
-[PA05](https://github.com/alejofig/VinilosApp/wiki/PA03) | 13/05/2023 | Juan Ramírez| HU07- Crear un álbum  |Pruebas E2E automatizadas - Espresso | Funcional | AP03
+[PA05](https://github.com/alejofig/VinilosApp/wiki/PA05) | 13/05/2023 | Juan Ramírez| HU07- Crear un álbum  |Pruebas E2E automatizadas - Espresso | Funcional | AP03
 
