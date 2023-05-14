@@ -5,3 +5,6 @@ Para el Sprint 1 se tenia planeado desarrollar 9 PHU, correspondientes a 3 histo
 
 
 # Reflexión estimación de velocidad
+Se concluye que los cálculos fueron bastante precisos respecto a la estimación de velocidad. Distribuir las 3 historias de usuario entre los cuatro miembros del equipo resultó ser una carga de trabajo manejable, especialmente considerando que ningún miembro del grupo tenia experiencia en la programación para dispositivos móviles.
+
+En última instancia, al comparar la velocidad estimada con la velocidad real, podemos afirmar que éramos capaces de cumplir con la velocidad prevista. Sin embargo, debido a problemas de organización y ejecución, la mayoría de las tareas se llevaron a cabo durante la segunda semana del sprint.
