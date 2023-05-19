@@ -47,6 +47,8 @@ Nivel | Tipo | Técnica | Objetivo
 -- | -- | -- | --
 Sistema | Funcional | Pruebas E2E manuales | 1
 Sistema | Funcional | Pruebas E2E automatizadas - Espresso | 2
+Sistema | Funcional | Pruebas de Reconocimiento  | 3
+Sistema | Funcional | Pruebas de Accesibilidad | 4
 
 
 ## 2.5 Distribución de Esfuerzo
@@ -55,7 +57,7 @@ Sistema | Funcional | Pruebas E2E automatizadas - Espresso | 2
 Semana | Duración | Actividad
 -- | -- | -- 
 1 | 0.5h | Definir estrategia de pruebas
-1 | 3.5h | Realizar codelabs/tutoriales 
-2 | 1h| Definir pruebas E2E para las historias de usuario del sprint
-2 | 2h| Realizar pruebas E2E para las historias de usuario del sprint
+1 | 2h | Realizar codelabs/tutoriales 
+1 | 1h| Definir pruebas E2E para las historias de usuario del sprint
+2 | 1h| Realizar pruebas E2E para las historias de usuario del sprint
 2 | 1h| Analizar los resultados de las pruebas E2E para las historias de usuario del sprint
