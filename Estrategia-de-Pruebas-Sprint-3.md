@@ -59,7 +59,7 @@ Semana | Duración | Actividad
 1 | 0.5h | Definir estrategia de pruebas
 1 | 2h | Realizar codelabs/tutoriales 
 1 | 1h| Definir pruebas E2E para las historias de usuario del sprint
-2 | 1h| Realizar pruebas E2E para las historias de usuario del sprint
-2 | 1h| Realizar pruebas E2E para las historias de usuario del sprint
-2 | 1h| Realizar pruebas E2E para las historias de usuario del sprint
+1 | 1h| Realizar pruebas E2E manuales y automatizadas para las historias de usuario del sprint
+2 | 1h| Realizar reporte del perfilamiento de la app
+2 | 1.5h| Realizar pruebas de reconocimiento y accesibilidad 
 2 | 1h| Analizar los resultados de las pruebas E2E para las historias de usuario del sprint
