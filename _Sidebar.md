@@ -40,6 +40,7 @@
 #### Sprint 3
 * [Acta 7](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EY7THLETemZMvev3sNLsh88B1ZOXYV9TO4Tt95AwdAyP-w?e=BXwLx9)
 
+* [Diseño Arquitectónico](https://github.com/alejofig/VinilosApp/wiki/Diseño-ArquitectónicoS3)
 
 
 * * *
