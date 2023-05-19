@@ -35,6 +35,8 @@
 * [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-PruebasS2)
 * [Reporte del perfilamiento](https://github.com/alejofig/VinilosApp/wiki/Reporte-del-perfilamiento)
 * [Micro optimizaciones](https://github.com/alejofig/VinilosApp/wiki/Micro-optimizaciones)
+* [Retrospectiva Sprint 2](https://github.com/alejofig/VinilosApp/wiki/retrospectiva-sprint-2)
+* [Burn Down Chart y Reflexión Estimación S2](https://github.com/alejofig/VinilosApp/wiki/Burn-Down-Chart-S2)
 * * *
 
 #### Sprint 3
