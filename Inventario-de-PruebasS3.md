@@ -17,5 +17,7 @@ ID | Fecha | Tester | Funcionalidad | Técnica | Tipo | Ambiente de pruebas
 [AU01](https://github.com/alejofig/VinilosApp/wiki/AU01) | 25/05/2023 |  Alejandro Figueroa |HU05- Consultar listado de coleccionistas | Pruebas E2E automatizadas - Espresso| Funcional | AP01
 [AU02](https://github.com/alejofig/VinilosApp/wiki/AU02) | 25/05/2023 | Juan Ramírez| HU06- Consultar la información detallada de coleccionista  |Pruebas E2E automatizadas - Espresso | Funcional | AP03
 [AU03](https://github.com/alejofig/VinilosApp/wiki/AU03) | 25/05/2023 |  Alberto Álvarez | HU09- Comentar un álbum | Pruebas E2E automatizadas - Espresso | Funcional | AP04
+[RE01](https://github.com/alejofig/VinilosApp/wiki/RE01) | 25/05/2023 |  XX | Todas | Pruebas de Reconocimiento | Funcional | XX
+[AC01](https://github.com/alejofig/VinilosApp/wiki/AC01) | 25/05/2023 |  XX | Todas | Pruebas de Accesibilidad | Funcional | XX
 
 
