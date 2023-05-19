@@ -45,7 +45,7 @@
 * [Diseño Arquitectónico](https://github.com/alejofig/VinilosApp/wiki/Diseño-ArquitectónicoS3)
 * [Estrategia de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Estrategia-de-Pruebas-Sprint-3)
 * [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-PruebasS3)
-* [Reporte del perfilamiento](https://github.com/alejofig/VinilosApp/wiki/Reporte-del-perfilamientoS3)
+* [Análisis de desempeño y perfilamiento](https://github.com/alejofig/VinilosApp/wiki/Reporte-del-perfilamientoS3)
 * [Micro optimizaciones](https://github.com/alejofig/VinilosApp/wiki/Micro-optimizaciones3)
 * [Buenas prácticas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad](https://github.com/alejofig/VinilosApp/wiki/pacticas)
 * [Análisis de accesibilidad](https://github.com/alejofig/VinilosApp/wiki/accesibilidad) 
