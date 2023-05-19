@@ -39,8 +39,11 @@
 
 #### Sprint 3
 * [Acta 7](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EY7THLETemZMvev3sNLsh88B1ZOXYV9TO4Tt95AwdAyP-w?e=BXwLx9)
-
+* Acta 8
 * [Diseño Arquitectónico](https://github.com/alejofig/VinilosApp/wiki/Diseño-ArquitectónicoS3)
+* [Estrategia de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Estrategia-de-Pruebas-Sprint-3)
+* [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-PruebasS3)
+* [Reporte del perfilamiento](https://github.com/alejofig/VinilosApp/wiki/Reporte-del-perfilamientoS3)
 
 
 * * *
