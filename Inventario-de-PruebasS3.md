@@ -14,8 +14,8 @@ ID | Fecha | Tester | Funcionalidad | Técnica | Tipo | Ambiente de pruebas
 [MA01](https://github.com/alejofig/VinilosApp/wiki/MA01) | 25/05/2023 |  Alejandro Figueroa |HU05- Consultar listado de coleccionistas |Pruebas E2E manuales | Funcional | AP01
 [MA02](https://github.com/alejofig/VinilosApp/wiki/MA02) | 25/05/2023 | Juan Ramírez| HU06- Consultar la información detallada de coleccionista  |Pruebas E2E manuales | Funcional | AP03
 [MA03](https://github.com/alejofig/VinilosApp/wiki/MA03) | 25/05/2023 |  Beatriz Mejia | HU09- Comentar un álbum | Pruebas E2E manuales | Funcional | AP02
-[PA01](https://github.com/alejofig/VinilosApp/wiki/PA01) | 13/05/2023 |  Alberto Álvarez | HU01- Consultar catálogo de álbumes  |Pruebas E2E automatizadas - Espresso | Funcional | AP04
-[PA02](https://github.com/alejofig/VinilosApp/wiki/PA02) | 13/05/2023 |  Beatriz Mejia | HU02- Consultar la información detallada de un álbum |Pruebas E2E automatizadas - Espresso | Funcional | AP02
-[PA03](https://github.com/alejofig/VinilosApp/wiki/PA03) | 13/05/2023 |  Alejandro Figueroa | HU03- Consultar el listado de artistas |Pruebas E2E automatizadas - Espresso | Funcional | AP01
-[PA04](https://github.com/alejofig/VinilosApp/wiki/PA04) | 13/05/2023 |  Alejandro Figueroa | HU04- Consultar la información detallada de un artista |Pruebas E2E automatizadas - Espresso | Funcional | AP01
-[PA05](https://github.com/alejofig/VinilosApp/wiki/PA05) | 13/05/2023 | Juan Ramírez| HU07- Crear un álbum  |Pruebas E2E automatizadas - Espresso | Funcional | AP03
+[AU01](https://github.com/alejofig/VinilosApp/wiki/AU01) | 25/05/2023 |  Alejandro Figueroa |HU05- Consultar listado de coleccionistas | Pruebas E2E automatizadas - Espresso| Funcional | AP01
+[AU02](https://github.com/alejofig/VinilosApp/wiki/AU02) | 25/05/2023 | Juan Ramírez| HU06- Consultar la información detallada de coleccionista  |Pruebas E2E automatizadas - Espresso | Funcional | AP03
+[AU03](https://github.com/alejofig/VinilosApp/wiki/AU03) | 25/05/2023 |  Alberto Álvarez | HU09- Comentar un álbum | Pruebas E2E automatizadas - Espresso | Funcional | AP04
+
+
