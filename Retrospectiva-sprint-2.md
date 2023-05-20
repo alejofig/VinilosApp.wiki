@@ -1,5 +1,5 @@
 # Retrospectiva Sprint 2
-Enlace al tablero en MIRO https://miro.com/app/board/uXjVMNKetw4=/?share_link_id=631155727340
+Enlace al tablero en MIRO https://miro.com/welcomeonboard/SXNqb0Q1SGJqTDBMZXd3d0xzNlVWcXp0amhweUlnN3J0RVJnTUFCZU41YUM0VjdWUjdkSmllM004Nkk0MmpVRHwzNDU4NzY0NTMyMTE0NTIzMDg4fDI=?share_link_id=320888012469
 
 # Reflexión individual
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/b61ba9c5-eaee-4de0-82bb-28c4376347b6)
