@@ -11,8 +11,8 @@ AP04 | Emulador Pixel 5 API UpsideDownCake / Apple M1 pro - RAM 16gb - Disco SSD
 
 ID | Fecha | Tester | Funcionalidad | Técnica | Tipo | Ambiente de pruebas
 -- | -- | -- | -- | -- | -- | --  
-[MA01](https://github.com/alejofig/VinilosApp/wiki/MA01) | 25/05/2023 |  Alejandro Figueroa |HU05- Consultar listado de coleccionistas |Pruebas E2E manuales | Funcional | AP01
-[MA02](https://github.com/alejofig/VinilosApp/wiki/MA02) | 25/05/2023 | Juan Ramírez| HU06- Consultar la información detallada de coleccionista  |Pruebas E2E manuales | Funcional | AP03
+[MA01](https://github.com/alejofig/VinilosApp/wiki/MA01) | 25/05/2023 |   Juan Ramírez  |HU05- Consultar listado de coleccionistas |Pruebas E2E manuales | Funcional | AP03
+[MA02](https://github.com/alejofig/VinilosApp/wiki/MA02) | 25/05/2023 | Alejandro Figueroa | HU06- Consultar la información detallada de coleccionista  |Pruebas E2E manuales | Funcional | AP01
 [MA03](https://github.com/alejofig/VinilosApp/wiki/MA03) | 25/05/2023 |  Beatriz Mejia | HU09- Comentar un álbum | Pruebas E2E manuales | Funcional | AP02
 [AU01](https://github.com/alejofig/VinilosApp/wiki/AU01) | 25/05/2023 |  Juan Ramírez  |HU05- Consultar listado de coleccionistas | Pruebas E2E automatizadas - Espresso| Funcional | AP03
 [AU02](https://github.com/alejofig/VinilosApp/wiki/AU02) | 25/05/2023 | Alejandro Figueroa | HU06- Consultar la información detallada de coleccionista  |Pruebas E2E automatizadas - Espresso | Funcional | AP01
