@@ -1,0 +1,7 @@
+# Optimizaciones de performace con la herramienta Lint de Android
+Al emplear la herramienta, pudimos constatar la presencia de recursos no utilizados, los cuales fueron eliminados o corregidos siguiendo la recomendación de Lint
+* Antes de Lint 4 warnings de Performance:
+![image](https://github.com/alejofig/VinilosApp/assets/111938579/bae320ae-3793-46ff-8c72-69a29bafc6a3)
+
+
+* Despues de Lint 0 warnings de Performance:
