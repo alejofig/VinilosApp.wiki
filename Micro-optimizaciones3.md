@@ -6,7 +6,8 @@ Al emplear la herramienta, pudimos constatar la presencia de recursos no utiliza
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/bae320ae-3793-46ff-8c72-69a29bafc6a3)
 
 
-* Despues de Lint 0 warnings de Performance, Internacionalización y accesibilidad:
+* Despues de Lint 0 warnings de Performance:
 
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/e9fb4ece-887b-4a95-b157-83d0483385ae)
 
+* Internacionalización y accesibilidad:
