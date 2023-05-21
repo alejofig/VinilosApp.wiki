@@ -6,12 +6,12 @@ Enlace al tablero en MIRO https://miro.com/welcomeonboard/SXNqb0Q1SGJqTDBMZXd3d0
 
 
 # Puesta en Común
-![image](https://user-images.githubusercontent.com/111938579/235572072-4813a7a5-6235-4d9c-ae74-fad166d04216.png)
+![image](https://github.com/alejofig/VinilosApp/assets/111938579/9bfad522-e1dd-4808-81a1-88d8aacbe576)
 
 
 # Votación
-![image](https://user-images.githubusercontent.com/111938579/235572367-a3c0e051-c021-4c71-b73e-c6385c17e4ab.png)
+![image](https://github.com/alejofig/VinilosApp/assets/111938579/b07a278f-d3f8-43b9-a90b-67befd911262)
 
 
 # Compromisos y acciones de mejora
-![image](https://user-images.githubusercontent.com/111938579/235572848-e43fceeb-0e64-4335-9b21-8ad1b6956017.png)
+![image](https://github.com/alejofig/VinilosApp/assets/111938579/54196789-a210-4203-a8e9-cb3b3b23e696)
