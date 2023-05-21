@@ -9,8 +9,10 @@ Se ejecuto la aplicacion antes y despues de aplicar las microoptimizaciones real
 * Navegar a la lista de coleccionistas
 
 ## Dispositivos utilizados
-### Dispositivo numero 1 : Xiaomi MI 9 SE - Octa Core 2,8Ghz - 6 RAM - Android 10
 
+| Dispositivo| Especificaciones |
+|--------|------|
+| Xiaomi MI 9 SE | Octa Core 2,8Ghz - 6 RAM - Android 10 |
 
 ## Analisis dispositivo #1
 ### Reporte de uso de CPU dispositivo 1
@@ -45,6 +47,7 @@ Durante las pruebas se pueden ver los eventos de red en este caso se ejecutnan l
 * Artistas
 * Detalle Artista
 * Coleccionistas
+
 las peticiones de lista de albums no se realizaron porque se mantenian almacenados los datos en cache, la velocidad de las transmisiones fue al rededor de 0.7kb/s
 
  
