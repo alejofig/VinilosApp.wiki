@@ -8,6 +8,10 @@ Se ejecuto la aplicacion antes y despues de aplicar las microoptimizaciones real
 * Selecionar un Artista
 * Navegar a la lista de coleccionistas
 
+## Dispositivos utilizados
+### Dispositivo numero 1 : Xiaomi MI 9 SE - Octa Core 2,8Ghz - 6 RAM - Android 10
+
+
 ## Analisis dispositivo #1
 ### Reporte de uso de CPU dispositivo 1
 ![cpu_m1](https://github.com/alejofig/VinilosApp/assets/32364385/1c5f92aa-202b-4894-8a06-6385ebf57b68)
