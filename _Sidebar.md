@@ -41,7 +41,7 @@
 
 #### Sprint 3
 * [Acta 7](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EY7THLETemZMvev3sNLsh88B1ZOXYV9TO4Tt95AwdAyP-w?e=BXwLx9)
-* Acta 8](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EQH2tUrsuEtNvoy-v1DA1ycBFGCUiy4zWs1KEcCNSVoNnw?e=lUrMAB)
+* [Acta 8](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EQH2tUrsuEtNvoy-v1DA1ycBFGCUiy4zWs1KEcCNSVoNnw?e=lUrMAB)
 * [Diseño Arquitectónico](https://github.com/alejofig/VinilosApp/wiki/Diseño-ArquitectónicoS3)
 * [Estrategia de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Estrategia-de-Pruebas-Sprint-3)
 * [Inventario de Pruebas](https://github.com/alejofig/VinilosApp/wiki/Inventario-de-PruebasS3)
