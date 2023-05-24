@@ -1,5 +1,5 @@
 # Diagrama de Clases
-![image](https://github.com/alejofig/VinilosApp/assets/111938579/c0f6365e-5977-4a2d-bbb2-594df6aa79cb)
+![image](https://github.com/alejofig/VinilosApp/assets/111938579/cb3bea05-3094-48fd-8d0a-ea25b20bd6f5)
 
 
 
