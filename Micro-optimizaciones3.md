@@ -10,4 +10,4 @@ Al emplear la herramienta, pudimos constatar la presencia de recursos no utiliza
 
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/e9fb4ece-887b-4a95-b157-83d0483385ae)
 
-* Internacionalización y accesibilidad:
+* Despues de Lint 0 warnings de Internacionalización y accesibilidad:
