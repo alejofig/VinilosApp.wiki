@@ -8,6 +8,7 @@ Se realizó las pruebas de accesibilidad por medio de la herramienta "Test de ac
 
 ## HU02- Consultar la información detallada de un álbum
 
+![image](https://github.com/alejofig/VinilosApp/assets/111938579/d4d1b0df-847c-4b28-a55f-29e79d512e2c)
 
 
 
@@ -29,6 +30,7 @@ Se realizó las pruebas de accesibilidad por medio de la herramienta "Test de ac
 
 ## HU07- Crear un álbum	
 
+![image](https://github.com/alejofig/VinilosApp/assets/111938579/06b958bd-977d-4171-9f95-cfc53d61aa52)
 
 
 
