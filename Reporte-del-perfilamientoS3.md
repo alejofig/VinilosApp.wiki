@@ -51,7 +51,7 @@ Durante las pruebas se pueden ver los eventos de red en este caso se ejecutnan l
 las peticiones de lista de albums no se realizaron porque se mantenian almacenados los datos en cache, la velocidad de las transmisiones fue al rededor de 0.7kb/s
 
  
-# Prueba ejecutada
+# Prueba ejecutada 2
 Se ejecuto la aplicacion antes y despues de aplicar las microoptimizaciones realizando los siguentes pasos
 
 
@@ -67,7 +67,7 @@ Se ejecuto la aplicacion antes y despues de aplicar las microoptimizaciones real
 |--------|------|
 | Samsung S22+ |Snapdragon 8 Gen 1 Octa-Core de 2.99GHz - 8Gb RAM - Android 13 |
 
-## Analisis dispositivo #1
+## Analisis dispositivo #2
 ### Reporte de uso de CPU dispositivo 2
 <img width="1006" alt="image" src="https://github.com/alejofig/VinilosApp/assets/32213352/32f1fc5e-e39c-4f32-8cbb-ed91106b5005">
 
