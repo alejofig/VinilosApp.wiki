@@ -23,7 +23,7 @@ Se realizó las pruebas de accesibilidad por medio de la herramienta "Test de ac
 
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/d4d1b0df-847c-4b28-a55f-29e79d512e2c)
 
-*Ajuste de texto: com.mobiles.vinilosapp:id/action_bar Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+* Ajuste de texto: com.mobiles.vinilosapp:id/action_bar Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
 * Ajuste de texto
 com.mobiles.vinilosapp:id/add_comment
