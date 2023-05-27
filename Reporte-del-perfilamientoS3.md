@@ -51,4 +51,57 @@ Durante las pruebas se pueden ver los eventos de red en este caso se ejecutnan l
 las peticiones de lista de albums no se realizaron porque se mantenian almacenados los datos en cache, la velocidad de las transmisiones fue al rededor de 0.7kb/s
 
  
+# Prueba ejecutada
+Se ejecuto la aplicacion antes y despues de aplicar las microoptimizaciones realizando los siguentes pasos
+
+
+* Abrir Aplicación selecionar un album
+* voler a la vista de lista de albums
+* Navegar a la lista de artistas
+* Selecionar un Artista
+* Navegar a la lista de coleccionistas
+
+## Dispositivos utilizados
+
+| Dispositivo| Especificaciones |
+|--------|------|
+| Samsung S22+ |Snapdragon 8 Gen 1 Octa-Core de 2.99GHz - 8Gb RAM - Android 13 |
+
+## Analisis dispositivo #1
+### Reporte de uso de CPU dispositivo 2
+<img width="1006" alt="image" src="https://github.com/alejofig/VinilosApp/assets/32213352/32f1fc5e-e39c-4f32-8cbb-ed91106b5005">
+
+
+En el reporte se ven 6 picos que corresponden a: 
+
+* 15% cpu de applicacion, 14% cpu otros procesos - ver detalle album
+* 23% cpu de applicacion, 17% cpu otros procesos -  volver a la lista
+* 22% cpu de applicacion, 23% cpu otros procesos - ver la lista de artistas
+* 20% cpu de applicacion, 23% cpu otros procesos -  ver detalle album
+* 16% cpu de applicacion, 24% cpu otros procesos -  volver lista artistas
+* 20% cpu de applicacion, 23% cpu otros procesos -  ver coleccionistas
+
+
+Otros hallazgos importantes fueron:
+
+* El consumo máximo de CPU durante toda la prueba fue de 23%.
+
+
+## Reporte uso de memoria dispositivo 2
+<img width="833" alt="image" src="https://github.com/alejofig/VinilosApp/assets/32213352/acdac9ad-b1b3-42f4-be29-83b0c018177f">
+
+La memoria tiene un uso máximo total de 320Mb y mínimo de 220Mb. Además, el uso de cache se verifica como aumenta el uso de memoria.
+
+## Reporte uso de Red
+<img width="1491" alt="image" src="https://github.com/alejofig/VinilosApp/assets/32213352/34077b08-1c1c-43f2-acd1-1040334f3434">
+Durante las pruebas se pueden ver los eventos de red en este caso se ejecutnan los eventos de:
+* Ver album
+* Detalle album
+* Artistas
+* Detalle Artistas
+
+Las peticiones hechas sumaron 4kb.
+
+ 
+
 
