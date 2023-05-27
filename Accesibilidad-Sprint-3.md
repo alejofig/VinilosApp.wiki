@@ -50,6 +50,7 @@ La relación de contraste del texto del elemento es 1.77. Esta cifra se basa en 
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/ff4bd6df-e7c3-4a33-a540-229b03a8d5be)
 
 
+
 ## HU04- Consultar la información detallada de un artista	
 
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/ae48962f-8371-412f-93ff-695a39ee2ab5)
@@ -69,6 +70,16 @@ La relación de contraste del texto del elemento es 1.77. Esta cifra se basa en 
 
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/06b958bd-977d-4171-9f95-cfc53d61aa52)
 
+* Contraste de la imagen: com.mobiles.vinilosapp:id/albumCreateImage La relación de contraste de la imagen es 1.55. Esta relación se basa en un color de primer plano estimado de #000000 y un color de fondo estimado de #2E2E2E. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior? Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+* Contraste de la imagen: com.mobiles.vinilosapp:id/text_input_end_icon La relación de contraste de la imagen es 1.55. Esta relación se basa en un color de primer plano estimado de #292929 y un color de fondo estimado de #474646. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+* Contraste de la imagen: com.mobiles.vinilosapp:id/text_input_end_icon La relación de contraste de la imagen es 1.55. Esta relación se basa en un color de primer plano estimado de #292929 y un color de fondo estimado de #474646. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+* Contraste del texto: com.mobiles.vinilosapp:id/txt_album_name La relación de contraste del texto del elemento es 1.55. Esta cifra se basa en un color de primer plano estimado de #292929 y un color de fondo estimado de #474646. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+* Contraste del texto: com.mobiles.vinilosapp:id/txt_album_desc La relación de contraste del texto del elemento es 1.81. Esta cifra se basa en un color de primer plano estimado de #1C1C1C y un color de fondo estimado de #474646. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+* Contraste del texto: com.mobiles.vinilosapp:id/etDate La relación de contraste del texto del elemento es 1.81. Esta cifra se basa en un color de primer plano estimado de #1C1C1C y un color de fondo estimado de #474646. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+* Descripciones de elementos: com.mobiles.vinilosapp:id/text_input_end_icon El texto hablado de este elemento en el que se puede hacer clic: "no marcado, Mostrar menú desplegable" es idéntico al de otros 1 elementos.
+* Ajuste de texto: com.mobiles.vinilosapp:id/txt_album_desc Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+* Ajuste de texto: com.mobiles.vinilosapp:id/album_create_button Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+* Ajuste de texto: com.mobiles.vinilosapp:id/action_bar Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
 
 ## HU09- Comentar un álbum	
