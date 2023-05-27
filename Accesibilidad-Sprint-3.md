@@ -23,6 +23,27 @@ Se realizó las pruebas de accesibilidad por medio de la herramienta "Test de ac
 
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/d4d1b0df-847c-4b28-a55f-29e79d512e2c)
 
+*Ajuste de texto: com.mobiles.vinilosapp:id/action_bar Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+* Ajuste de texto
+com.mobiles.vinilosapp:id/add_comment
+Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+* Contraste del texto
+com.mobiles.vinilosapp:id/add_comment
+La relación de contraste del texto del elemento es 1.77. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #03DAC5. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3.00 o a un valor superior.
+
+* Contraste del texto: com.mobiles.vinilosapp:id/descripcionTextView La relación de contraste del texto del elemento es 1.66. Esta cifra se basa en un color de primer plano estimado de #1E1E1E y un color de fondo estimado de #424242. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+* Contraste del texto: com.mobiles.vinilosapp:id/descripcionTextView La relación de contraste del texto del elemento es 1.66. Esta cifra se basa en un color de primer plano estimado de #1E1E1E y un color de fondo estimado de #424242. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+* Contraste del texto: com.mobiles.vinilosapp:id/descripcionTextView La relación de contraste del texto del elemento es 1.66. Esta cifra se basa en un color de primer plano estimado de #1E1E1E y un color de fondo estimado de #424242. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+* Contraste del texto: com.mobiles.vinilosapp:id/descripcionTextView La relación de contraste del texto del elemento es 1.66. Esta cifra se basa en un color de primer plano estimado de #1E1E1E y un color de fondo estimado de #424242. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+* Contraste del texto: com.mobiles.vinilosapp:id/descripcionTextView La relación de contraste del texto del elemento es 1.66. Esta cifra se basa en un color de primer plano estimado de #1E1E1E y un color de fondo estimado de #424242. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+* Ajuste de texto: com.mobiles.vinilosapp:id/action_bar Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
 ## HU03- Consultar el listado de artistas	
 
