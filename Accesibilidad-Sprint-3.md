@@ -44,3 +44,12 @@ Se realizó las pruebas de accesibilidad por medio de la herramienta "Test de ac
 
 
 # Análisis con herramienta Lint
+
+# Optimizaciones de performace con la herramienta Lint de Android
+Al emplear la herramienta, pudimos constatar la presencia de 6 warnings de Accesibilidad: 
+
+![image](https://github.com/alejofig/VinilosApp/assets/111938579/bae320ae-3793-46ff-8c72-69a29bafc6a3)
+
+
+* Después de emplear las sugerencias de Lint 0 warnings accesibilidad:
+![image](https://github.com/alejofig/VinilosApp/assets/111938579/de2d4586-751a-4c03-9618-1f7f86b31370)
