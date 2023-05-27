@@ -5,6 +5,27 @@ Se realizó las pruebas de accesibilidad por medio de la herramienta "Test de ac
 
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/7d93df9f-3416-450c-8a85-4230095bb2f2)
 
+* Ajuste de texto: com.mobiles.vinilosapp:id/add_album Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+ 
+* Contraste del texto: com.mobiles.vinilosapp:id/search La relación de contraste del texto del elemento es 1.34. Esta cifra se basa en un color de primer plano estimado de #151515 y un color de fondo estimado de #2E2E2E. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3.00 o a un valor superior.
+
+Contraste del texto
+com.mobiles.vinilosapp:id/add_album
+La relación de contraste del texto del elemento es 1.77. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #03DAC5. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3.00 o a un valor superior.
+
+Ajuste de texto
+com.mobiles.vinilosapp:id/search
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Ajuste de texto
+com.mobiles.vinilosapp:id/action_bar
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Descripciones de elementos
+[32,87][173,141]
+El texto hablado de este elemento en el que no se puede hacer clic: "Albums" es idéntico al de otros 1 elementos.
+
+
 
 ## HU02- Consultar la información detallada de un álbum
 
