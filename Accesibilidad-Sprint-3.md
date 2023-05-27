@@ -59,6 +59,7 @@ Se realizó las pruebas de accesibilidad por medio de la herramienta "Test de ac
 
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/5adba2b8-fb7c-42f6-9428-d3155d15e470)
 
+* Ajuste de texto: com.mobiles.vinilosapp:id/action_bar Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
 ## HU07- Crear un álbum	
 
@@ -79,6 +80,9 @@ Se realizó las pruebas de accesibilidad por medio de la herramienta "Test de ac
 
 ![image](https://github.com/alejofig/VinilosApp/assets/111938579/4a849770-df19-43b5-8a3b-f82dccf3d504)
 
+* Contraste del texto: com.mobiles.vinilosapp:id/txt_album_comment La relación de contraste del texto del elemento es 1.81. Esta cifra se basa en un color de primer plano estimado de #1C1C1C y un color de fondo estimado de #474646. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+* Ajuste de texto: com.mobiles.vinilosapp:id/txt_album_comment Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+* Ajuste de texto: com.mobiles.vinilosapp:id/action_bar Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
 
 # Análisis con herramienta Lint
