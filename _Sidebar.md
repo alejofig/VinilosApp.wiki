@@ -50,7 +50,7 @@
 * [Micro optimizaciones](https://github.com/alejofig/VinilosApp/wiki/Micro-optimizaciones3)
 * [Buenas prácticas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad](https://github.com/alejofig/VinilosApp/wiki/pacticas)
 * [Análisis de accesibilidad](https://github.com/alejofig/VinilosApp/wiki/Accesibilidad-Sprint-3) 
-
+* [Pruebas de exploración (Monkey)](https://github.com/alejofig/VinilosApp/wiki/Pruebas-de-exploraci%C3%B3n-(Monkey))
 
 
 * * *
