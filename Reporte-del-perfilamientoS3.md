@@ -102,6 +102,66 @@ Durante las pruebas se pueden ver los eventos de red en este caso se ejecutnan l
 
 Las peticiones hechas sumaron 4kb.
 
+
+# Prueba ejecutada 3
+Se ejecuto la ultima version de la aplicación opteniendo los siguientes resultados
+
+
+* Abrir Aplicación selecionar un album
+* Crear un comentario
+* voler a la vista de lista de albums
+* Navegar a la lista de artistas
+* Selecionar un Artista
+* Navegar a la lista de coleccionistas
+* Seleccionar un coleccionista
+
+## Dispositivos utilizados
+
+| Dispositivo| Especificaciones |
+|--------|------|
+| Xiomi Redmi Note 8 |Qualcomm Snapdragon 665 2.01GHz - 4Gb RAM - Android 10|
+
+## Analisis dispositivo #3
+### Reporte de uso de CPU dispositivo 3
+![image](https://github.com/alejofig/VinilosApp/assets/39011208/0242ea29-b0c4-4329-ba86-b5cd5c88150d)
+
+
+En el reporte se ven 5 picos que corresponden a: 
+
+* 28% cpu de applicacion, 22% cpu otros procesos - ver lista de albumes
+* 9% cpu de applicacion, 33% cpu otros procesos -  seleciconar un album
+* 7% cpu de applicacion, 35% cpu otros procesos - crear un comentario
+* 21% cpu de applicacion, 10% cpu otros procesos -  ver lista coleccionistas
+* 19% cpu de applicacion, 38% cpu otros procesos -  ver coleccionistas
+
+Otros hallazgos importantes fueron:
+
+* El consumo máximo de CPU durante toda la prueba fue de 28%.
+
+
+## Reporte uso de memoria dispositivo 3
+![image](https://github.com/alejofig/VinilosApp/assets/39011208/569d0207-02d2-4a08-8a1b-3669eeb0389b)
+
+
+La memoria tiene un uso máximo total de 206Mb y mínimo de 131Mb.
+
+## Reporte uso de Red
+![image](https://github.com/alejofig/VinilosApp/assets/39011208/20ff4573-c747-46c7-b5b1-d68f6713af97)
+
+
+Durante las pruebas se pueden ver los eventos de red en este caso se ejecutan los eventos de:
+
+* Ver albumes
+* Detalle album
+* Crear comentario
+* Artistas
+* Detalle Artistas
+* Coleccionistas
+* Detalle de coleccionista
+* Crear un album
+
+Las peticiones hechas sumaron 17.498KB.
+
  
 
 
