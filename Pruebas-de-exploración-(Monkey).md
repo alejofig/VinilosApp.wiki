@@ -6,7 +6,8 @@ _El número de eventos fue de 500 con un tiempo de ejecución de 2433ms_
 
 ## Video
 
-https://github.com/alejofig/VinilosApp/assets/32213352/16f43fbc-c800-4f78-ad6b-569e9a22e4d0
+Uploading Grabación de pantalla 2023-05-27 a la(s) 10.53.40 p.m..mov…
+
 
 ## Respuesta de la exploración
 
