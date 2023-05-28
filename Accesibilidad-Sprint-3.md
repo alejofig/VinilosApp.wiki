@@ -84,6 +84,12 @@ Se realizó las pruebas de accesibilidad por medio de la herramienta "Test de ac
 * Ajuste de texto: com.mobiles.vinilosapp:id/txt_album_comment Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 * Ajuste de texto: com.mobiles.vinilosapp:id/action_bar Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
+# Aplicación corregida 
+De acuerdo con los puntos obtenidos en el Test de accesibilidad, se realizaron las correcciones sugeridas y se obtuvo finalmente una aplicacion sin sugerencias de accesibilidad:
+
+![image](https://github.com/alejofig/VinilosApp/assets/111938579/1cb88133-482f-4d16-9e85-a691e3d1dc82)
+
+
 
 # Análisis con herramienta Lint
 
