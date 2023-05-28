@@ -2,7 +2,7 @@
 
 Para la ejecución del monkey se utilizó la herramienta propia de Android en su API Upsidedowncake en un Pixel 5.
 
-_El número de eventos fue de 500 con un tiempo de ejecución de 2433ms_
+_El número de eventos fue de 5000 con un tiempo de ejecución de 11295ms
 
 ## Video
 
