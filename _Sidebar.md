@@ -48,7 +48,7 @@
 * [Pruebas de reconocimiento Rippers Firebase](https://github.com/alejofig/VinilosApp/wiki/Pruebas-reconocimiento-firebase)
 * [Análisis de desempeño y perfilamiento](https://github.com/alejofig/VinilosApp/wiki/Reporte-del-perfilamientoS3)
 * [Micro optimizaciones](https://github.com/alejofig/VinilosApp/wiki/Micro-optimizaciones3)
-* [Buenas prácticas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad](https://github.com/alejofig/VinilosApp/wiki/pacticas)
+* [Buenas prácticas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad](https://github.com/alejofig/VinilosApp/wiki/Pr%C3%A1cticas-usadas-para-mejorar-consumo-de-memoria-y-evitar-ANRs.)
 * [Análisis de accesibilidad](https://github.com/alejofig/VinilosApp/wiki/Accesibilidad-Sprint-3) 
 * [Pruebas de exploración (Monkey)](https://github.com/alejofig/VinilosApp/wiki/Pruebas-de-exploraci%C3%B3n-(Monkey))
 
