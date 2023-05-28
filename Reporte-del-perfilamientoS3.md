@@ -43,6 +43,7 @@ Respecto a la memoria total del dispositivo se encontro un minimo de **138.7Mb**
 ![image](https://github.com/alejofig/VinilosApp/assets/32364385/2d0e3cd2-17cb-4aba-8ab9-8789cb397950)
 
 Durante las pruebas se pueden ver los eventos de red en este caso se ejecutnan los eventos de:
+
 * detalle Album
 * Artistas
 * Detalle Artista
@@ -53,7 +54,6 @@ las peticiones de lista de albums no se realizaron porque se mantenian almacenad
  
 # Prueba ejecutada 2
 Se ejecuto la aplicacion antes y despues de aplicar las microoptimizaciones realizando los siguentes pasos
-
 
 * Abrir Aplicación selecionar un album
 * voler a la vista de lista de albums
@@ -95,6 +95,7 @@ La memoria tiene un uso máximo total de 320Mb y mínimo de 220Mb. Además, el u
 ## Reporte uso de Red
 <img width="1491" alt="image" src="https://github.com/alejofig/VinilosApp/assets/32213352/34077b08-1c1c-43f2-acd1-1040334f3434">
 Durante las pruebas se pueden ver los eventos de red en este caso se ejecutnan los eventos de:
+
 * Ver album
 * Detalle album
 * Artistas
